@@ -1,0 +1,6 @@
+[
+  "test_app.py::test_root_contains_canvas",
+  "test_app.py::test_root_content_type_html",
+  "test_app.py::test_root_status_code",
+  "test_app.py::test_static_file_exists"
+]
